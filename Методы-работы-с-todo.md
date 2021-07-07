@@ -295,7 +295,7 @@ status code 200
 ```
 
 ## Удалить todo
-
+Метод переписывается, изменится структура ответа
 ### Запрос
 
     DELETE todo/<todo_id>
@@ -312,6 +312,6 @@ status code 200
     "n": 1,
     "nModified": 1,
     "ok": 1.0,
-    "updatedExisting": false
+    "updatedExisting": true
 }
 ```
